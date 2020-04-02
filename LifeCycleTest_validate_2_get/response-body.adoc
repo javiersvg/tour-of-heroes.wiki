@@ -1,0 +1,41 @@
+[source,options="nowrap"]
+----
+{
+  "_embedded" : {
+    "ex:heroes" : [ {
+      "name" : "Antman",
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:8080/heroes/5e86626a475cb73251317217"
+        },
+        "ex:hero" : {
+          "href" : "http://localhost:8080/heroes/5e86626a475cb73251317217"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:8080/heroes{?page,size,sort}",
+      "templated" : true
+    },
+    "profile" : {
+      "href" : "http://localhost:8080/profile/heroes"
+    },
+    "search" : {
+      "href" : "http://localhost:8080/heroes/search"
+    },
+    "curies" : [ {
+      "href" : "http://localhost:8080/docs/{rel}.html",
+      "name" : "ex",
+      "templated" : true
+    } ]
+  },
+  "page" : {
+    "size" : 20,
+    "totalElements" : 1,
+    "totalPages" : 1,
+    "number" : 0
+  }
+}
+----

@@ -1,0 +1,28 @@
+[source,options="nowrap"]
+----
+{
+  "_embedded" : {
+    "ex:heroes" : [ {
+      "name" : "Antman",
+      "_links" : {
+        "self" : {
+          "href" : "http://localhost:8080/heroes/5e866272475cb7325131721c"
+        },
+        "ex:hero" : {
+          "href" : "http://localhost:8080/heroes/5e866272475cb7325131721c"
+        }
+      }
+    } ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:8080/heroes/search/findByNameLike?name=Antman"
+    },
+    "curies" : [ {
+      "href" : "http://localhost:8080/docs/{rel}.html",
+      "name" : "ex",
+      "templated" : true
+    } ]
+  }
+}
+----

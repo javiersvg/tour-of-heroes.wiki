@@ -1,0 +1,31 @@
+[source,options="nowrap"]
+----
+{
+  "_embedded" : {
+    "ex:heroes" : [ ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:8080/heroes{?page,size,sort}",
+      "templated" : true
+    },
+    "profile" : {
+      "href" : "http://localhost:8080/profile/heroes"
+    },
+    "search" : {
+      "href" : "http://localhost:8080/heroes/search"
+    },
+    "curies" : [ {
+      "href" : "http://localhost:8080/docs/{rel}.html",
+      "name" : "ex",
+      "templated" : true
+    } ]
+  },
+  "page" : {
+    "size" : 20,
+    "totalElements" : 0,
+    "totalPages" : 0,
+    "number" : 0
+  }
+}
+----

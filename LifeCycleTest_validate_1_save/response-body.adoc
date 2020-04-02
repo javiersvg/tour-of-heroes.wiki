@@ -1,0 +1,19 @@
+[source,options="nowrap"]
+----
+{
+  "name" : "Antman",
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:8080/heroes/5e86626a475cb73251317217"
+    },
+    "ex:hero" : {
+      "href" : "http://localhost:8080/heroes/5e86626a475cb73251317217"
+    },
+    "curies" : [ {
+      "href" : "http://localhost:8080/docs/{rel}.html",
+      "name" : "ex",
+      "templated" : true
+    } ]
+  }
+}
+----
