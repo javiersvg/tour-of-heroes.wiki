@@ -1,3 +1,4 @@
 Welcome to the tour-of-heroes wiki!
 
 include::heroes.adoc
+heroes.adoc[Heroes]
