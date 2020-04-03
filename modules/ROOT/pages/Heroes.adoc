@@ -1,0 +1,12 @@
+== Heroes
+
+[[hero-get]]
+=== Get a hero
+
+Get the Hero you want.
+
+==== Response structure
+
+include::HeroTest_validate_shouldNotReturnHero:partial$curl-request.adoc[]
+include::HeroTest_validate_shouldNotReturnHero:partial$http-request.adoc[]
+include::HeroTest_validate_shouldNotReturnHero:partial$http-response.adoc[]

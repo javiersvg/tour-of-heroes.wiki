@@ -2,3 +2,5 @@
 name: heroes-service
 title: Heroes service
 version: 0.0.1
+prerelease: true
+start_page: ROOT:Heroes.adoc
